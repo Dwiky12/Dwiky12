@@ -47,7 +47,7 @@ Berikut adalah teknologi dan alat yang saya gunakan dalam pengembangan perangkat
 
 ### 📈 GitHub Analytics
 
-![GitHub Metrics](https://metrics.lecoq.io/Dwiky12)
+![GitHub Streak](https://streak-stats.demolab.com?user=Dwiky12&theme=radical&hide_border=true)
 
 ---
 <p align="center">
