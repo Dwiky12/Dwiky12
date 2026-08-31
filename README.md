@@ -47,7 +47,9 @@ Berikut adalah teknologi dan alat yang saya gunakan dalam pengembangan perangkat
 
 ### 📈 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.herokuapp.com/api?username=Dwiky12&show_icons=true&theme=radical&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dwiky12&show_icons=true&theme=radical&hide_border=true&v=1)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dwiky12&layout=compact&theme=radical&hide_border=true&v=1)
 
 ---
 <p align="center">
